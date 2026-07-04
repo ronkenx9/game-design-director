@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Design Director"
+  short_description: "Turn rough game ideas into playable specs"
+  default_prompt: "Use $game-design-director to turn my rough game idea into a coherent design spec before coding."
